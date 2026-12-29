@@ -1,0 +1,24 @@
+[package]
+name = "rsh"
+version = "0.1.0"
+edition = "2021"
+description = "Un shell (rsh) et un éditeur de texte (red) sans aucune dépendance externe"
+default-run = "rsh"
+
+[lib]
+name = "rsh"
+path = "src/lib.rs"
+
+[[bin]]
+name = "rsh"
+path = "src/bin/rsh.rs"
+
+[[bin]]
+name = "red"
+path = "src/bin/red.rs"
+
+# Volontairement vide : uniquement la bibliothèque standard.
+[dependencies]
+
+[profile.release]
+lto = true
